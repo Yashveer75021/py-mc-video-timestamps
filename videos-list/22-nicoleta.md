@@ -31,22 +31,22 @@ https://discourse.pymc.io/t/estimating-the-causal-network-of-developmental-neuro
 12:47 Simplified structure model of Bayesian model 
 14:02 Technical specification 
 16:34 Model checking 
-	16:43 Trace plots of hyperprior (Two chain) 
-	17:05 Trace plots of hyperprior and priors 
-	17:39 Energy transition and marginal energy plots  
-	18:20 Statistical summary
+16:43 Trace plots of hyperprior (Two chain) 
+17:05 Trace plots of hyperprior and priors 
+17:39 Energy transition and marginal energy plots  
+18:20 Statistical summary
 18:49 Result 
-	18:53 Distribution of compound
-	19:15 Brief analysis
-	20:37 Predictions
+18:53 Distribution of compound
+19:15 Brief analysis
+20:37 Predictions
 22:17 Model comparison
-	22:35 Regression vs Multivariate 
-	23:23 Causal Vs NON-Causal 
-	24:09 Imputation by distribution vs Imputation by mean 
+22:35 Regression vs Multivariate 
+23:23 Causal Vs NON-Causal 
+24:09 Imputation by distribution vs Imputation by mean 
 24:53 Final Thoughts 
-	24:55 Main outcomes 
-	25:36 Key lessons learned 
-	26:35 Essential resources kits
+24:55 Main outcomes 
+25:36 Key lessons learned 
+26:35 Essential resources kits
 26:59 Acknowledgments  
 
 Speaker bio:
